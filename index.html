@@ -2,18 +2,33 @@
 <html>
 <head>
     <meta charset="UTF-8">
-    <title>Мой Магазин</title>
+    <title>Находка - Магазин</title>
     <style>
-        body { font-family: sans-serif; text-align: center; padding: 20px; }
-        .item { border: 1px solid #ccc; padding: 10px; margin: 10px; border-radius: 10px; }
+        body { font-family: 'Segoe UI', sans-serif; background-color: #f4f4f9; padding: 20px; }
+        .header { text-align: center; color: #333; }
+        .catalog { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 20px; }
+        .item { background: white; padding: 15px; border-radius: 15px; box-shadow: 0 4px 6px rgba(0,0,0,0.1); text-align: center; }
+        .item img { width: 100%; border-radius: 10px; }
+        button { background-color: #0088cc; color: white; border: none; padding: 10px 20px; border-radius: 8px; cursor: pointer; margin-top: 10px; }
     </style>
 </head>
 <body>
-    <h1>Вещи на продажу</h1>
-    <div class="item">
-        <h3>Кроссовки</h3>
-        <p>Цена: 2000 руб.</p>
-        <button>Купить</button>
+    <div class="header">
+        <h1>Магазин "Находка"</h1>
+        <p>Лучшие товары здесь!</p>
+    </div>
+    
+    <div class="catalog">
+        <div class="item">
+            <h3>Кроссовки</h3>
+            <p>Цена: 2000 руб.</p>
+            <button>Купить</button>
+        </div>
+        <div class="item">
+            <h3>Худи</h3>
+            <p>Цена: 1500 руб.</p>
+            <button>Купить</button>
+        </div>
     </div>
 </body>
 </html>
